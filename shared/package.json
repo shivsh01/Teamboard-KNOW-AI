@@ -1,0 +1,13 @@
+{
+  "name": "@teamboard/shared",
+  "version": "1.0.0",
+  "description": "Shared types and Zod schemas for TeamBoard",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "zod": "^3.22.4"
+  }
+}
